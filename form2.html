@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Form</title>
+    <style>
+        fieldset {
+            background-color: rgb(212, 71, 137);
+            border-radius: 15px;
+            width: 300px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        legend {
+            font-weight: bold;
+            font-size: 1.2em;
+        }
+
+        input,
+        select,
+        textarea {
+            width: 100%;
+            margin-bottom: 10px;
+            padding: 5px;
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+
+<body>
+    <fieldset>
+        <legend>Student Form</legend>
+        <form>
+            Name: <input type="text" name="name"><br><br>
+            Roll No: <input type="number" name="Rollon No"><br><br>
+            year: <input type="number" name="year"><br><br>
+            Gender:
+            <input type="radio" name="Gender"> Male
+            <input type="radio" name="Gender"> Female<br><br>
+            Select your Hobbies:
+            <select>
+                <option>Singing</option>
+                <option>Dancing</option>
+                <option>Painting</option>
+                <option>Writing</option>
+                <option selected>singing</option>
+            </select>
+            <br><br>
+
+            Faculty: <input type="number" name="Faculty"><br><br>
+            Email: <input type="number" name="email"><br><br>
+            Comment: <textarea rows="2" rows="5"> Leave your comment here</textarea><br><br>
+            <input type="Submit">
+            <input type="button" value="Exit" </form>
+    </fieldset>
+</body>
+
+</html>
